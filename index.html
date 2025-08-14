@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Union Vapeshop - Premium Vape Products & E-Liquids</title>
+  <meta name="description" content="Discover premium vape products, e-liquids, and accessories at Union Vapeshop. Quality guaranteed with fast shipping and expert customer service.">
+  <meta name="keywords" content="vape, e-liquid, vaping, premium vape products, vape shop, electronic cigarettes">
+  
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <a href="#" class="logo" aria-label="Union Vapeshop Home">
+      <img src="./assets/logo.png" alt="Union Vapeshop Logo">
+    </a>
+    <nav id="mainNav" role="navigation" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Premium Vape Products</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">
+        Shop Now
+      </button>
+    </section>
+
+    <section id="products" class="product-catalog">
+      <h2>Our Premium Products</h2>
+      <div class="product-filters">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="devices">Devices</button>
+        <button class="filter-btn" data-filter="liquids">E-Liquids</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+      
+      <div class="card-container" id="productContainer">
+        <article class="card" data-category="devices">
+          <div class="card-image">
+            <img src="./assets/box.png" alt="VaporMax Pro Device" loading="lazy" />
+            <div class="product-badge">New</div>
+          </div>
+          <div class="card-content">
+            <h3 class="heading">VaporMax Pro</h3>
+            <p class="author">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-text">(4.8/5)</span>
+            </div>
+            <div class="price">$89.99</div>
+            <div class="card-actions">
+              <button class="view-btn" data-product="vapormax-pro">View Details</button>
+              <button class="add-to-cart-btn" data-product="vapormax-pro" data-price="89.99">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="liquids">
+          <div class="card-image">
+            <img src="./assets/box.png" alt="Premium Berry Blend E-Liquid" loading="lazy" />
+            <div class="product-badge sale">Sale</div>
+          </div>
+          <div class="card-content">
+            <h3 class="heading">Berry Blast E-Liquid</h3>
+            <p class="author">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis nostrud exercitation.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-text">(4.6/5)</span>
+            </div>
+            <div class="price">
+              <span class="original-price">$24.99</span>
+              <span class="sale-price">$19.99</span>
+            </div>
+            <div class="card-actions">
+              <button class="view-btn" data-product="berry-blast">View Details</button>
+              <button class="add-to-cart-btn" data-product="berry-blast" data-price="19.99">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="accessories">
+          <div class="card-image">
+            <img src="./assets/box.png" alt="Premium Vape Coils" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <h3 class="heading">Premium Coil Pack</h3>
+            <p class="author">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-text">(4.9/5)</span>
+            </div>
+            <div class="price">$15.99</div>
+            <div class="card-actions">
+              <button class="view-btn" data-product="premium-coils">View Details</button>
+              <button class="add-to-cart-btn" data-product="premium-coils" data-price="15.99">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="devices">
+          <div class="card-image">
+            <img src="./assets/box.png" alt="Starter Kit for Beginners" loading="lazy" />
+          </div>
+          <div class="card-content">
+            <h3 class="heading">Beginner Starter Kit</h3>
+            <p class="author">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit.</p>
+            <div class="product-rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-text">(4.5/5)</span>
+            </div>
+            <div class="price">$45.99</div>
+            <div class="card-actions">
+              <button class="view-btn" data-product="starter-kit">View Details</button>
+              <button class="add-to-cart-btn" data-product="starter-kit" data-price="45.99">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div id="cartModal" class="modal" role="dialog" aria-labelledby="cartTitle" aria-hidden="true">
+      <div class="modal-content cart-modal">
+        <div class="modal-header">
+          <h3 id="cartTitle">Shopping Cart</h3>
+          <button class="close-modal" id="closeCartModal" aria-label="Close cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: $<span id="cartTotal">0.00</span></strong>
+          </div>
+          <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" id="closeModal" aria-label="Close product details">&times;</button>
+        <img id="modalImg" src="" alt="Product Image" />
+        <h3 id="modalTitle"></h3>
+        <div class="modal-rating" id="modalRating"></div>
+        <p id="modalDesc"></p>
+        <div class="modal-features" id="modalFeatures"></div>
+        <div id="modalPrice" class="price"></div>
+        <button class="add-to-cart-btn" id="modalAddToCart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonial-container">
+        <div class="testimonial">
+          <div class="testimonial-content">
+            <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore!"</p>
+            <div class="testimonial-author">
+              <strong>Sarah M.</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-content">
+            <p>"Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Highly recommend!"</p>
+            <div class="testimonial-author">
+              <strong>Mike R.</strong>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <div class="testimonial-content">
+            <p>"Duis aute irure dolor in reprehenderit in voluptate velit esse. Great value for money!"</p>
+            <div class="testimonial-author">
+              <strong>Jessica L.</strong>
+              <span class="stars">★★★★☆</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <h2>About Union Vapeshop</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      </p>
+      <div class="features-grid">
+        <div class="feature">
+          <h3>🚚 Fast Shipping</h3>
+          <p>Lorem ipsum dolor sit amet consectetur</p>
+        </div>
+        <div class="feature">
+          <h3>🛡️ Quality Guaranteed</h3>
+          <p>Sed do eiusmod tempor incididunt ut</p>
+        </div>
+        <div class="feature">
+          <h3>💬 Expert Support</h3>
+          <p>Ut enim ad minim veniam quis nostrud</p>
+        </div>
+        <div class="feature">
+          <h3>🔄 Easy Returns</h3>
+          <p>Duis aute irure dolor in reprehenderit</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <h2>Contact Us</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt!</p>
+          <div class="contact-details">
+            <p><strong>Email:</strong> <a href="mailto:support@unionvapeshop.com">support@unionvapeshop.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+1234567890">(123) 456-7890</a></p>
+            <p><strong>Hours:</strong> Mon-Fri 9AM-6PM EST</p>
+          </div>
+        </div>
+        
+        <form class="contact-form" id="contactForm">
+          <h3>Send us a Message</h3>
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="general">General Inquiry</option>
+              <option value="support">Product Support</option>
+              <option value="order">Order Question</option>
+              <option value="feedback">Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Union Vapeshop</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h4>Customer Service</h4>
+        <a href="#shipping">Shipping Info</a>
+        <a href="#returns">Returns</a>
+        <a href="#faq">FAQ</a>
+        <a href="#privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Union Vapeshop. All rights reserved.</p>
+      <p class="age-warning">⚠️ Must be 21+ to purchase. Keep out of reach of children and pets.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
